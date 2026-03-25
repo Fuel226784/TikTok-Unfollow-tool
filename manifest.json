@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "TikTok Bulk Unfollower",
+  "version": "1.0",
+  "description": "TikTokのフォローを一括で解除する拡張機能です。",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.tiktok.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
